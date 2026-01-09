@@ -94,15 +94,7 @@
 - Minimal, distraction-free note-taking workflow
 - `Rust` `CLI`
 
-### 🧠 [Brain Tumor Extraction From MRI](https://github.com/amritessh/BrainTumorExtractionFromMRI)
-**Medical Image Processing for Tumor Detection**
-- Advanced image processing techniques for extracting brain tumors from MRI scans
-- `MATLAB` `Image Processing` `Medical Imaging`
 
-### 🤖 [presbot-server](https://github.com/amritessh/presbot-server)
-**AI-Powered Presentation Assistant Backend**
-- Production backend service for AI-driven presentation assistance
-- `Python` `Flask` `LLM Integration`
 
 ## 📊 GitHub Stats
 
