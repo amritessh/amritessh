@@ -6,18 +6,18 @@
 
 ## 🚀 About Me
 
-- 🎓 **MS in Computer Software Engineering** @ Northeastern University (Expected May 2026)
-- 💼 **AI Software Engineer** @ DMSB AI Strategic Hub (DASH) — building AI-powered systems and optimizing GPU infrastructure
-- 🔧 Currently working with **vLLM, LangChain, RAG pipelines** and managing **NVIDIA RTX PRO 6000 / RTX A6000** GPU clusters
-- 🚀 Starting as **Software Engineer Co-op @ MasterControl** in January 2026
+- 🎓 **MS in Computer Software Engineering** @ Northeastern University
+- 💼 **AI Software Engineer** @ DMSB AI Strategic Hub (DASH) — AI systems, GPU infrastructure, backups and security hardening
+- 🔧 Working with **vLLM, RAG pipelines, MCP servers** and NVIDIA Blackwell / RTX A6000 GPU hosts
 - 📍 Based in Boston, MA
 
 ## 💼 What I'm Working On
 
-- 🔥 Optimizing LLM inference — achieved **6x throughput improvement** migrating from Ollama to vLLM
-- 🏗️ Building production AI services with containerized deployments (Docker, PM2, nginx)
-- 🤖 Developing RAG-powered applications with real-time response optimization
-- ☁️ AWS infrastructure automation with Terraform, Packer, and CI/CD pipelines
+- 🔪 **[scalpel](https://github.com/amritessh/scalpel)** — symbol-level code retrieval MCP server: `get_symbol(name)` returns a definition span + usages, never a whole file. Research artifact: [scalpel-fse2027-artifact](https://github.com/amritessh/scalpel-fse2027-artifact)
+- 🔥 LLM inference — **6x throughput** moving from Ollama to vLLM
+- 🏗️ Self-hosted production infra: Docker, nginx, monitoring (Prometheus/Grafana), nightly backups with ZFS snapshots
+- 📚 RAG knowledge bot over internal docs, deployed on-prem
+- 🖥️ [gpu-scheduler](https://github.com/amritessh/gpu-scheduler) — mini-Slurm GPU job scheduler; [smart-home-designer](https://github.com/amritessh/smart-home-designer) — Java design patterns project
 
 ## 🛠️ Tech Stack
 
@@ -82,19 +82,22 @@
 
 ## 🔥 Featured Projects
 
+### 🔪 [scalpel](https://github.com/amritessh/scalpel)
+**Symbol-level codebase retrieval MCP server** — cuts agent context by returning definitions + usages instead of whole files; evaluated in an ablation study.
+- `MCP` `Code Retrieval` `LLM Agents`
+
+### 🚨 [incident-lens](https://github.com/amritessh/incident-lens)
+**Open-source MCP server for agentic incident diagnosis** across Prometheus, Loki, Sentry and GitHub.
+- `MCP` `Observability` `Agents`
+
+### 🧩 [mcp-hub](https://github.com/amritessh/mcp-hub)
+**Community registry for MCP servers** — install any MCP server into Claude Code with one command.
+
 ### 🏥 [ezMedSafe](https://github.com/amritessh/ezMedSafe)
-**AI-Powered Drug Interaction & Adverse Event Early Warning System**
-- Built AI agents using LangChain with MCP and RAG (Google Gemini, Neo4j, Pinecone)
-- Scalable microservices platform with Node.js, Prisma, React, deployed via Docker & Kubernetes (K3s)
-- `Node.js` `React` `Neo4j` `Pinecone` `LangChain` `Docker` `Kubernetes`
+**AI-Powered Drug Interaction & Adverse Event Early Warning System** (LangChain, Gemini, Neo4j, Pinecone, K3s)
 
 ### 📝 [ezNote](https://github.com/amritessh/ezNote)
-**Zero-friction note taking for developers who live in the terminal**
-- Built with Rust for blazing-fast performance
-- Minimal, distraction-free note-taking workflow
-- `Rust` `CLI`
-
-
+**Terminal-first note taking in Rust**
 
 ## 📊 GitHub Stats
 
